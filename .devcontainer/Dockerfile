@@ -1,6 +1,6 @@
 # The published devcontainer-base image, pinned by digest so every host builds on the same base.
 # Update the pin after devcontainer-base publishes a new image.
-FROM ghcr.io/depasqualeorg/devcontainer-base:4663053@sha256:18d0bc78346523ea14ce8c093aa779413a0afc84f92179551e4c89a4909c2b31
+FROM ghcr.io/depasqualeorg/devcontainer-base:78f99128e782@sha256:7bd6d1731d4d23787f1681badbac854fd4bce92a5a67053fb6c68190864f2fbe
 
 # Pin the pnpm store to a project-local path so it lands on the dedicated named
 # volume (see docker-compose.dev.yml) instead of $HOME or the host bind mount.
